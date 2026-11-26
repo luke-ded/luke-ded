@@ -60,7 +60,7 @@ I am a Computer Science major at the University of Central Florida passionate ab
 ## ✨ My Favorite Projects:
 
 ### **[walkUCF](https://github.com/luke-ded/walkucf)**:
-At the University of Central Florida, students often use unconventional routes when walking across campus. As a result, traditional mapping services provide inaccurate info to those looking for the fastest paths. That's why I developed walkUCF, a virtual walking map web application built for how students genuinely walk.
+At the University of Central Florida, students often use unconventional routes when walking across campus. As a result, traditional mapping services provide inaccurate info to those looking for the fastest paths. That's why I developed walkUCF, a virtual walking map web application built for how students genuinely walk. This project has 2,000 to 5,000 weekly users!
 
 walkUCF goes beyond the basics by allowing users to:   
 🚪 Choose which building entrances to use.   
@@ -73,14 +73,16 @@ walkUCF goes beyond the basics by allowing users to:
 Check it out at **[walkUCF.com](https://walkucf.com/)**!   
 Check out the UCF Today **[news article](https://www.ucf.edu/news/programming-student-develops-app-that-maps-the-quickest-routes-around-the-ucf-campus/)** featuring this project!
 
-### **[FDelete](https://github.com/luke-ded/fdelete)**:
-When taking code notes for a compiled language, those pesky executables end up littering the folder and make it difficult to view your notes later! That's why I developed FDelete, a windows application that removes all the files of desired extensions from the desired folders.
+### **[Image Colorization as Quantized Color Classification](https://github.com/luke-ded/cv-image-colorization)**:
+An encoder-decoder image colorization model from scratch with a U-Net style architecture. The goal of the model is to take a grayscale input (L) and produce a color output (ab). The model’s output is quantized over ab color bins to produce vivid colors instead of the muddier results produced by models without this step. Muddiness is also mitigated through class rebalancing; rare, vivid colors are weighted more heavily than common colors.
 
-While this could have been a simple command line application, FDelete gives the user a better experience with:   
-🎨 An intuitive User Interface.   
-⚙️ Saved settings for fine grained control.   
-🛡️ Built in safeguards.   
-🚫 Invalid extension and invalid directory lists.
+Some cool things about the architecture are:
+🎨 Optimization for vivid colors.   
+⚙️ Quantizing colors into bins.   
+🛡️ Class rebalancing.   
+🚫 Skip connections.
+
+### Check out more of my projects below!
 
 ## 📊 My Top Languages This Week:
 ![Top Langs](https://wakatime.com/share/@169512de-9814-48c0-a9f1-edaff0481c77/d50f6e50-cf22-402f-a1a7-3c91ac8ac7f9.svg)
